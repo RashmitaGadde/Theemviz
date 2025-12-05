@@ -428,6 +428,7 @@ color: #391400;}
     display: flex;
     align-items: center;
 }
+
 .plus-img{
     margin-left: 20px;
     margin-top: 15px;
@@ -476,4 +477,79 @@ padding-top: 20px;
     color: #391400;
     margin-top: 10px;
 margin-bottom: 10px;
+}
+.faq-htext{
+    font-weight: 800;
+    font-size: 25px;
+color: #391400;
+margin-bottom: 20px;}
+
+.faq{
+    display: flex;
+    margin-bottom: 70px;
+}
+.faq-left{
+    margin-top: 100px;
+    margin-right: 150px;
+    width:90%;
+}
+.faq-right{
+    margin-top: 100px;
+    margin-left: 150px;
+}
+.up-img{
+    display: flex;
+}
+.faq-box{
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid #EF6D58;    
+}
+.up-img{
+    margin-left: 20px;
+}
+.up{
+    margin-left: 80px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.down-img{
+    padding: 20px;
+    border: 1px solid #EF6D58; 
+    display: flex;
+}
+.down{
+    margin-left: 100px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.down2{
+    margin-left: 250px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.down3{
+    margin-left: 140px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+.map-img{
+    width: 100%;
+    margin-top: 30px;
+}
+.intouch-box{
+    position: relative;
+bottom: 550px;
+padding: 90px 40px;
+border: 1px solid #EF6D58;
+width: 30%;
+background-color: #fff;
+margin-left: 40px;
+}
+.input{
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+.input2{
+    margin-bottom: 30px;
 }
